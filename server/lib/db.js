@@ -10,7 +10,24 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-export const DATA_DIR = path.join(__dirname, '..', 'data');
+const BUNDLED_DATA_DIR = path.join(__dirname, '..', 'data');
+
+// On Vercel the deployed code is read-only; only /tmp is writable. There the
+// data lives in /tmp, starting from a copy of the bundled server/data files.
+// /tmp is per-instance and temporary, so changes reset when Vercel recycles
+// the instance - fine for a demo. DATA_DIR can also be set explicitly.
+export const DATA_DIR =
+  process.env.DATA_DIR || (process.env.VERCEL ? path.join('/tmp', 'novatech-data') : BUNDLED_DATA_DIR);
+
+if (DATA_DIR !== BUNDLED_DATA_DIR && !fs.existsSync(path.join(DATA_DIR, 'users.txt'))) {
+  fs.mkdirSync(DATA_DIR, { recursive: true });
+  if (fs.existsSync(BUNDLED_DATA_DIR)) {
+    for (const f of fs.readdirSync(BUNDLED_DATA_DIR).filter((f) => f.endsWith('.txt'))) {
+      fs.copyFileSync(path.join(BUNDLED_DATA_DIR, f), path.join(DATA_DIR, f));
+    }
+  }
+  // If the bundled files were not shipped, ensureSeed() in index.js regenerates the demo data.
+}
 
 const filePath = (table) => path.join(DATA_DIR, `${table}.txt`);
 export const now = () => new Date().toISOString();
