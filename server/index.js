@@ -46,3 +46,6 @@ function schedule() {
 schedule();
 
 app.listen(PORT, () => console.log(`NovaTech IIS API running on http://localhost:${PORT}`));
+
+// Vercel's Express runtime serves the exported app.
+export default app;
