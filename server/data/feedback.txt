@@ -1,0 +1,2 @@
+# NovaTech IIS data file: feedback.txt | one JSON record per line | 1 record(s)
+{"id":"FB-1001","projectId":"PRJ-1005","projectTitle":"HR Self-Service Kiosk","clientId":"CLI-1010","clientName":"Sarah Johnson","rating":5,"communication":5,"quality":5,"timeliness":4,"comment":"Excellent delivery - staff adoption was immediate. Weekly updates from Priya were very helpful.","createdAt":"2026-11-15T14:05:35.663Z"}

@@ -1,0 +1,11 @@
+# NovaTech IIS data file: settings.txt | one JSON record per line | 10 record(s)
+{"id":"companyName","key":"companyName","label":"Company name","group":"General","type":"text","value":"NovaTech Solutions"}
+{"id":"currency","key":"currency","label":"Currency symbol","group":"General","type":"text","value":"RM"}
+{"id":"maintenanceBanner","key":"maintenanceBanner","label":"Announcement banner (blank = hidden)","group":"General","type":"text","value":""}
+{"id":"proposalResponseDays","key":"proposalResponseDays","label":"Proposal response window (days)","group":"Projects","type":"number","value":7}
+{"id":"reminderIntervalHours","key":"reminderIntervalHours","label":"Proposal reminder interval (hours)","group":"Projects","type":"number","value":24}
+{"id":"depositPercent","key":"depositPercent","label":"Default initial deposit (%)","group":"Finance","type":"number","value":30}
+{"id":"invoiceDueDays","key":"invoiceDueDays","label":"Invoice payment terms (days)","group":"Finance","type":"number","value":14}
+{"id":"automationIntervalSeconds","key":"automationIntervalSeconds","label":"Automation engine interval (seconds)","group":"System","type":"number","value":60}
+{"id":"allowCustomerRegistration","key":"allowCustomerRegistration","label":"Allow customer self-registration","group":"System","type":"boolean","value":true}
+{"id":"allowSupplierRegistration","key":"allowSupplierRegistration","label":"Allow supplier online registration","group":"System","type":"boolean","value":true}

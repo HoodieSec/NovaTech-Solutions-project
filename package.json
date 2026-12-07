@@ -1,0 +1,14 @@
+{
+  "name": "novatech-integrated-information-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NovaTech Integrated Information System - web prototype (React + Express, .txt file storage)",
+  "scripts": {
+    "setup": "npm install && npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently -k -n API,WEB -c cyan,magenta \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "seed": "npm run seed --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

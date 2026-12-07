@@ -1,0 +1,13 @@
+# NovaTech IIS data file: activity_log.txt | one JSON record per line | 12 record(s)
+{"id":"LOG-1001","at":"2026-12-03T14:05:35.692Z","userId":"CLI-1010","userName":"Sarah Johnson","role":"client","action":"Submitted project request","detail":"PRJ-1003 Inventory Analytics Dashboard"}
+{"id":"LOG-1002","at":"2026-12-04T11:05:35.692Z","userId":"SUP-1013","userName":"Farah Aziz","role":"supplier","action":"Submitted supplier registration","detail":"SUP-1013"}
+{"id":"LOG-1003","at":"2026-12-04T14:05:35.692Z","userId":"CLI-1010","userName":"Sarah Johnson","role":"client","action":"Approved proposal","detail":"PROP-1006"}
+{"id":"LOG-1004","at":"2026-12-04T14:05:35.692Z","userId":"EMP-1002","userName":"Daniel Lim","role":"project_manager","action":"Evaluated change request","detail":"CR-1001 -> Awaiting Client Approval"}
+{"id":"LOG-1005","at":"2026-12-04T14:05:35.692Z","userId":"EMP-1004","userName":"Hafiz Ismail","role":"software_engineer","action":"Reported issue","detail":"ISS-1001 on TSK-1005"}
+{"id":"LOG-1006","at":"2026-12-05T09:05:35.692Z","userId":"CLI-1010","userName":"Sarah Johnson","role":"client","action":"Made payment","detail":"PAY-1006 for INV-1008"}
+{"id":"LOG-1007","at":"2026-12-05T13:05:35.692Z","userId":"EMP-1009","userName":"Robert Chen","role":"management","action":"Generated report","detail":"Executive Summary"}
+{"id":"LOG-1008","at":"2026-12-05T14:06:42.840Z","userId":"EMP-1009","userName":"Robert Chen","role":"management","action":"Signed in","detail":""}
+{"id":"LOG-1009","at":"2026-12-07T00:56:55.743Z","userId":"SYSTEM","userName":"Automation Engine","role":"system","action":"Automation run","detail":"reminders=1, cancelled=0, overdue=0, statements=0"}
+{"id":"LOG-1010","at":"2026-12-07T11:44:38.124Z","userId":"SYSTEM","userName":"Automation Engine","role":"system","action":"Automation run","detail":"reminders=0, cancelled=1, overdue=0, statements=0"}
+{"id":"LOG-1011","at":"2026-12-07T11:44:48.587Z","userId":"CLI-1010","userName":"Sarah Johnson","role":"client","action":"Signed in","detail":""}
+{"id":"LOG-1012","at":"2026-12-07T11:47:48.061Z","userId":"CLI-1010","userName":"Sarah Johnson","role":"client","action":"Signed in","detail":""}

@@ -1,0 +1,3 @@
+# NovaTech IIS data file: project_notes.txt | one JSON record per line | 2 record(s)
+{"id":"NOTE-1001","projectId":"PRJ-1001","userId":"EMP-1002","userName":"Daniel Lim","role":"project_manager","text":"Team - card payments are the priority for MS-3. FPX can follow next sprint.","at":"2026-12-03T12:05:35.663Z"}
+{"id":"NOTE-1002","projectId":"PRJ-1001","userId":"EMP-1005","userName":"Chloe Tan","role":"software_engineer","text":"Checkout flow is on staging - please review before Thursday's client walkthrough.","at":"2026-12-05T08:05:35.663Z"}

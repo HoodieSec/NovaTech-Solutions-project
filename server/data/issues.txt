@@ -1,0 +1,2 @@
+# NovaTech IIS data file: issues.txt | one JSON record per line | 1 record(s)
+{"id":"ISS-1001","taskId":"TSK-1005","taskTitle":"Payment gateway API integration","projectId":"PRJ-1001","reporterId":"EMP-1004","reporterName":"Hafiz Ismail","title":"Sandbox payment API intermittently returns HTTP 502","severity":"High","description":"Roughly 1 in 5 sandbox calls fail; vendor ticket raised.","status":"Open","createdAt":"2026-12-04T14:05:35.662Z"}

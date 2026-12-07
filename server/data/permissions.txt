@@ -1,0 +1,8 @@
+# NovaTech IIS data file: permissions.txt | one JSON record per line | 7 record(s)
+{"id":"client","role":"client","permissions":["project.request","project.view_own","proposal.respond","cr.create","cr.approve","meeting.request","feedback.submit","payment.make"]}
+{"id":"project_manager","role":"project_manager","permissions":["project.view_all","project.manage","workspace.access","task.manage","team.manage","cr.create","cr.evaluate","meeting.manage","feedback.view"]}
+{"id":"software_engineer","role":"software_engineer","permissions":["workspace.access","task.update","issue.report","cr.create"]}
+{"id":"finance_officer","role":"finance_officer","permissions":["project.view_all","payment.process","invoice.manage","supplier.finance"]}
+{"id":"management","role":"management","permissions":["project.view_all","workspace.access","report.view","report.generate","feedback.view"]}
+{"id":"administrator","role":"administrator","permissions":["admin.users","admin.suppliers","admin.permissions","admin.settings","admin.logs","report.view"]}
+{"id":"supplier","role":"supplier","permissions":["supplier.portal"]}

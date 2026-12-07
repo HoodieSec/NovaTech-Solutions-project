@@ -1,0 +1,4 @@
+# NovaTech IIS data file: teams.txt | one JSON record per line | 3 record(s)
+{"id":"TEAM-1001","name":"Alpha Squad","category":"Web Development","leadId":"EMP-1004","memberIds":["EMP-1004","EMP-1005"],"createdAt":"2026-02-08T14:05:35.661Z"}
+{"id":"TEAM-1002","name":"Orion Mobile","category":"Mobile & Kiosk","leadId":"EMP-1006","memberIds":["EMP-1006","EMP-1007"],"createdAt":"2026-02-08T14:05:35.661Z"}
+{"id":"TEAM-1003","name":"Nebula Data","category":"Data & Integration","leadId":"EMP-1007","memberIds":["EMP-1005","EMP-1007"],"createdAt":"2026-03-30T14:05:35.661Z"}

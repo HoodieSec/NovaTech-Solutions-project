@@ -1,0 +1,5 @@
+# NovaTech IIS data file: supplier_payments.txt | one JSON record per line | 4 record(s)
+{"id":"SPAY-1001","statementId":"STM-1001","supplierId":"SUP-1012","period":"2026-09","amount":4240,"reference":"BT-1001","paidAt":"2026-10-14T10:00:00.000Z","paidBy":"Mei Ling Wong"}
+{"id":"SPAY-1002","statementId":"STM-1002","supplierId":"SUP-1014","period":"2026-09","amount":850,"reference":"BT-1002","paidAt":"2026-10-14T10:00:00.000Z","paidBy":"Mei Ling Wong"}
+{"id":"SPAY-1003","statementId":"STM-1003","supplierId":"SUP-1012","period":"2026-10","amount":3700,"reference":"BT-1003","paidAt":"2026-11-14T10:00:00.000Z","paidBy":"Mei Ling Wong"}
+{"id":"SPAY-1004","statementId":"STM-1004","supplierId":"SUP-1014","period":"2026-10","amount":850,"reference":"BT-1004","paidAt":"2026-11-14T10:00:00.000Z","paidBy":"Mei Ling Wong"}
